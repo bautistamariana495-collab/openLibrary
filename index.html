@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Biblioteca Open Library</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Buscador de Libros</h1>
+    
+    <div class="categories-container">
+        <button onclick="filtrarPorTema('Love')">Romance</button>
+        <button onclick="filtrarPorTema('Fiction')">Ficción</button>
+        <button onclick="filtrarPorTema('History')">Historia</button>
+        <button onclick="filtrarPorTema('Science')">Ciencia</button>
+    </div>
+
+    <div class="search-container">
+        <input type="text" id="bookInput" placeholder="Escribe un título...">
+        <button onclick="buscarLibros()">Buscar</button>
+    </div>
+
+    <div class="main-content">
+        <section id="results" class="grid-libros"></section>
+        <section id="details" class="detalle-libro"></section>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
